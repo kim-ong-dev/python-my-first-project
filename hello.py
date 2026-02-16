@@ -1,0 +1,1 @@
+print("Hello world - my programming journey starts now!")
